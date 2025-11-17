@@ -1,0 +1,150 @@
+/* ============================================
+   FEATURED TOURS SECTION STYLES
+   ============================================ */
+
+.feature-tour-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+  margin-bottom: 3rem;
+}
+
+/* Header với title */
+.feature-tour-header {
+  margin-bottom: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .feature-tour-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 3rem;
+  }
+}
+
+.feature-tour-title {
+  font-family: serif;
+}
+
+.feature-tour-title h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .feature-tour-title h2 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .feature-tour-title h2 {
+    font-size: 3rem;
+  }
+}
+
+.feature-tour-title p {
+  font-size: 1rem;
+  color: #6b7280;
+  margin: 0;
+  line-height: 1.5;
+}
+
+@media (min-width: 768px) {
+  .feature-tour-title p {
+    font-size: 1.125rem;
+  }
+}
+
+/* View All Tours Button */
+.feature-tour-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #d1d5db;
+  border-radius: 0.5rem;
+  background-color: transparent;
+  color: #374151;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.feature-tour-btn:hover {
+  background-color: #f3f4f6;
+  border-color: #9ca3af;
+  transform: translateX(4px);
+}
+
+.feature-tour-btn:active {
+  transform: translateX(2px);
+}
+
+.feature-tour-btn svg {
+  transition: transform 0.3s ease;
+}
+
+.feature-tour-btn:hover svg {
+  transform: translateX(4px);
+}
+
+/* Button ẩn trên mobile, hiện trên header ở tablet+ */
+.feature-tour-btn-header {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .feature-tour-btn-header {
+    display: inline-flex;
+  }
+}
+
+/* Button hiện ở dưới tours trên mobile, ẩn ở tablet+ */
+.feature-tour-btn-bottom {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .feature-tour-btn-bottom {
+    display: none;
+  }
+}
+
+/* Tours Grid */
+.feature-tour-tours {
+  display: grid;
+  gap: 1.5rem;
+  /* Mobile: 1 cột */
+  grid-template-columns: 1fr;
+}
+
+/* Tablet: 2 cột từ 640px */
+@media (min-width: 640px) {
+  .feature-tour-tours {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+/* Desktop: 3 cột từ 1024px */
+@media (min-width: 1024px) {
+  .feature-tour-tours {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Large Desktop: Có thể hiển thị 4 cột nếu cần */
+@media (min-width: 1280px) {
+  .feature-tour-tours {
+    gap: 2.5rem;
+  }
+}

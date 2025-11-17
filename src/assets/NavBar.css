@@ -1,0 +1,400 @@
+/* ============================================
+   NAVBAR STYLES - REUSABLE & RESPONSIVE
+   ============================================ */
+
+/* Base Navbar */
+.navbar {
+  background-color: white;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000 !important;
+}
+
+.navbar-transparent {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+}
+
+.navbar-solid {
+  background-color: white;
+}
+
+.navbar-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  justify-content: space-between;
+}
+
+/* Brand Section */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.navbar-brand:hover {
+  opacity: 0.8;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  background-color: #fff5f2;
+  border-radius: 50%;
+  padding: 0.5rem;
+}
+
+.navbar-brand-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1f2937;
+  white-space: nowrap;
+}
+
+/* Navigation Links - Desktop */
+.navbar-links-desktop {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .navbar-links-desktop {
+    display: block;
+  }
+}
+
+.navbar-links {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.navbar-links.mobile {
+  flex-direction: column;
+  gap: 0;
+  width: 100%;
+}
+
+.navbar-link {
+  color: #4b5563;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+
+.navbar-link:hover {
+  color: #ff5722;
+}
+
+.navbar-links.mobile .navbar-link {
+  width: 100%;
+  padding: 1rem;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.navbar-links.mobile .navbar-link:last-child {
+  border-bottom: none;
+}
+
+/* Page Title (Optional) */
+.navbar-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* Spacer - pushes items to the right */
+.navbar-spacer {
+  flex: 1;
+}
+
+/* User Section - Desktop */
+.navbar-actions-desktop {
+  display: none;
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .navbar-actions-desktop {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+}
+
+.navbar-user-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.user-avatar,
+.user-avatar-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.user-avatar {
+  background-color: #ff5722;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.user-avatar:hover {
+  transform: scale(1.05);
+}
+
+.user-avatar-img {
+  object-fit: cover;
+  border: 2px solid #f3f4f6;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.user-avatar-img:hover {
+  border-color: #ff5722;
+}
+
+.user-name {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #1f2937;
+  white-space: nowrap;
+}
+
+/* Logout Button */
+.navbar-logout {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #6b7280;
+  transition: all 0.2s;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.navbar-logout:hover {
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+
+.navbar-logout.mobile {
+  width: 100%;
+  justify-content: center;
+  padding: 0.75rem 1rem;
+  margin-top: 0.5rem;
+  font-size: 1rem;
+}
+
+.logout-text {
+  white-space: nowrap;
+}
+
+/* Auth Buttons */
+.auth-btn {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.signin-btn,
+.signup-btn {
+  padding: 0.5rem 1.25rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+  white-space: nowrap;
+  text-decoration: none;
+  text-align: center;
+}
+
+.signin-btn {
+  background-color: transparent;
+  color: #374151;
+}
+
+.signin-btn:hover {
+  background-color: #f3f4f6;
+}
+
+.signup-btn {
+  background-color: #ff5722;
+  color: white;
+}
+
+.signup-btn:hover {
+  background-color: #f4511e;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px rgba(255, 87, 34, 0.2);
+}
+
+.signin-btn.mobile,
+.signup-btn.mobile {
+  flex: 1;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #1f2937;
+  padding: 0.5rem;
+  margin-left: auto;
+  transition: background-color 0.2s;
+  border-radius: 8px;
+}
+
+.mobile-menu-btn:hover {
+  background-color: #f3f4f6;
+}
+
+@media (min-width: 768px) {
+  .mobile-menu-btn {
+    display: none;
+  }
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  display: block;
+  background-color: white;
+  border-top: 1px solid #e5e7eb;
+  padding: 1rem 0;
+  animation: slideDown 0.3s ease;
+}
+
+@media (min-width: 768px) {
+  .mobile-menu {
+    display: none;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mobile-menu-actions {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #f3f4f6;
+  margin-top: 0.5rem;
+}
+
+.mobile-user-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: #f9fafb;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
+
+.mobile-auth-buttons {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+/* Responsive Breakpoints */
+
+/* Mobile First - Base styles above */
+
+/* Tablet: 640px - 1023px */
+@media (min-width: 640px) and (max-width: 1023px) {
+  .navbar-container {
+    padding: 1rem 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .navbar-title {
+    font-size: 1.25rem;
+  }
+}
+
+/* Mobile: max-width: 639px */
+@media (max-width: 639px) {
+  .navbar-container {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .navbar-brand-name {
+    display: none;
+  }
+
+  .navbar-title {
+    font-size: 1.125rem;
+  }
+
+  .navbar-logo {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* Extra Small: max-width: 400px */
+@media (max-width: 400px) {
+  .navbar-container {
+    padding: 0.75rem;
+  }
+
+  .navbar-logo {
+    width: 36px;
+    height: 36px;
+  }
+
+  .navbar-title {
+    font-size: 1rem;
+  }
+}

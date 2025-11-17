@@ -1,0 +1,229 @@
+/* ==== Biến màu & font ==== */
+:root {
+  --primary: #ff5722;
+  --primary-dark: #f4511e;
+  --bg-gradient: linear-gradient(135deg, #fff5f2 0%, #ffe4dc 100%);
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --text-muted: #9ca3af;
+  --card-bg: white;
+  --link-bg: #f9fafb;
+  --link-bg-hover: #fff5f2;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ==== Layout chung ==== */
+.not-found-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-gradient);
+  padding: 2rem;
+  font-family: var(--font);
+  position: relative;
+  overflow: hidden;
+}
+
+/* ==== Hiệu ứng nền mờ ==== */
+.bg-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  z-index: 0;
+}
+.bg-blob.top {
+  top: 10%;
+  left: 10%;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 87, 34, 0.05);
+}
+.bg-blob.bottom {
+  bottom: 10%;
+  right: 10%;
+  width: 400px;
+  height: 400px;
+  background: rgba(244, 81, 30, 0.05);
+  filter: blur(80px);
+}
+
+/* ==== Nội dung chính ==== */
+.not-found-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+}
+
+/* ==== Logo bounce ==== */
+.logo-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  background: var(--card-bg);
+  border-radius: 50%;
+  margin-bottom: 2rem;
+  box-shadow: 0 10px 30px rgba(255, 87, 34, 0.2);
+  animation: bounce 2s infinite;
+}
+
+/* ==== 404 số ==== */
+.four-oh-four {
+  font-size: 10rem;
+  font-weight: 900;
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-dark) 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+  margin-bottom: 1rem;
+  text-shadow: 0 5px 15px rgba(255, 87, 34, 0.1);
+}
+
+/* ==== Tiêu đề & mô tả ==== */
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+.description {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0 auto 3rem;
+  max-width: 500px;
+}
+
+/* ==== Nút ==== */
+.btn-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn-primary {
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+  border: none;
+  box-shadow: 0 4px 12px rgba(255, 87, 34, 0.3);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 87, 34, 0.4);
+}
+.btn-secondary {
+  background: var(--card-bg);
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.btn-secondary:hover {
+  background: var(--primary);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 87, 34, 0.2);
+}
+
+/* ==== Khung liên kết phổ biến ==== */
+.popular-links {
+  margin-top: 4rem;
+  padding: 2rem;
+  background: var(--card-bg);
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+.popular-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-secondary);
+}
+.popular-header span {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.popular-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+.popular-link {
+  padding: 0.5rem 1.25rem;
+  background: var(--link-bg);
+  color: var(--text-secondary);
+  text-decoration: none;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+.popular-link:hover {
+  background: var(--link-bg-hover);
+  color: var(--primary);
+}
+
+/* ==== Footer text ==== */
+.footer-text {
+  margin-top: 3rem;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+.footer-text a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* ==== Responsive ==== */
+@media (max-width: 767px) {
+  .four-oh-four {
+    font-size: 6rem;
+  }
+  .title {
+    font-size: 1.75rem;
+  }
+  .description {
+    font-size: 1rem;
+  }
+}
+
+/* ==== Animation ==== */
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
